@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,255,255,0.3);
+}
+
+h1 {
+  text-align: center;
+  color: #00e6e6;
+}
+
+.coins {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.quiz-box {
+  text-align: center;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.option {
+  padding: 12px;
+  background: #2c5364;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.option:hover {
+  background: #00bcd4;
+}
+
+#nextBtn {
+  padding: 10px 20px;
+  background: gold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tournament {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#enterTournamentBtn {
+  background: limegreen;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
